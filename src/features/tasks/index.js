@@ -1,6 +1,8 @@
 export function initTasks(){
     return{
-        list: ()=> {},
+        list: ()=> {
+                 return "Estamos en Tareas"
+        },
         create: ()=> {},
         edit: ()=> {}
     }

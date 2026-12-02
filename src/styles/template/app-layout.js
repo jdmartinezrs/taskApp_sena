@@ -11,7 +11,14 @@ return `<div class= "app-layout">
 }
 
 function handleLayoutClick(event, layoutElement){
+if (!(event.target instanceof Element )) return;
 
+const link = event.target.closest(".app-sidebar__link");
+if(!link || !layoutElement.contains(link)) return;
+
+console.log(
+    `Seleccionaste: ${link.textContent.trim()} (${link.getAttribute("href")})`
+)
 }
 
 export function mountAppLayout(rootElement,options){

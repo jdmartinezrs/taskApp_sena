@@ -1,6 +1,8 @@
 export function initSales(){
     return{
-        list: ()=> {},
+        list: ()=> {
+            return "Estamos en ventas"
+        },
         create: ()=> {},
         edit: ()=> {}
     }

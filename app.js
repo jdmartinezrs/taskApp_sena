@@ -8,5 +8,8 @@ export function startApp(){
     //alert("Hola")
     mountAppLayout(rootElement,{sectionTitle:"Tareas", navigationItems});
     startRouter()
+    document.addEventListener(`DOMContentLoaded`,(e)=>{
+        console.log(`Bienvenido a mi web`)
+    })
 }
 
